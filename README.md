@@ -1,42 +1,44 @@
-# Halo, Saya Aqil Ommar! 👋
+# Hello, I'm Aqil Ommar! 👋
 
-Selamat datang di profil GitHub saya! Saya adalah seorang pengembang web yang berfokus pada teknologi full-stack. Saya memiliki ketertarikan mendalam dalam menciptakan solusi digital yang efisien, fungsional, dan memiliki antarmuka yang modern.
+Welcome to my GitHub profile! I am a web developer with a strong focus on full-stack technologies. I have a deep passion for creating efficient, highly functional digital solutions packaged with modern and responsive user interfaces.
 
 ---
 
 ## 🛠 Tech Stack & Tools
 
-Saya terbiasa bekerja dengan teknologi berikut untuk membangun aplikasi web:
+I am proficient in leveraging the following technologies and tools to build digital systems:
 
 *   **Languages:** PHP, SQL, JavaScript
 *   **Frameworks/Libraries:** Tailwind CSS
-*   **Design:** Canva (Layout & Visual Effects)
-*   **Hardware/Networking:** Optimization & Router Configuration
+*   **Design:** Canva (Layout Composition & Visual Effects)
+*   **Hardware/Networking:** Device Optimization & Dedicated Router Configurations
 
 ---
 
-## 🏆 Pencapaian & Proyek Unggulan
+## 🏆 Achievements & Featured Projects
 
-*   **Juara 2 LKS (Lomba Kompetensi Siswa) 2026** - *Web Technologies*
-*   **Digital Ticketing System:** Sistem pemesanan tiket drama sekolah berbasis web dengan fitur *barcode scanning* dan sistem pemilihan kursi (100-seat grid).
-*   **Portfolio Website:** Pengembangan website portfolio mobile-first dengan animasi scroll dan layout card-grid yang bersih.
-
----
-
-## 🚀 Apa yang Sedang Saya Kerjakan?
-
-Saat ini, saya terus mengasah kemampuan dalam:
-*   Membangun aplikasi web yang lebih kompleks menggunakan integrasi database yang optimal.
-*   Eksplorasi UI/UX menggunakan Tailwind CSS untuk menciptakan pengalaman pengguna yang lebih baik.
-*   Optimasi perangkat keras untuk efisiensi jaringan dan performa sistem.
+*   **2nd Place Winner - LKS (Lomba Kompetensi Siswa) 2026** - *Web Technologies*
+*   **Top 100 Finalist - Mayar Vibe Coding Competition 2026** - *Prompt Engineering & AI-Driven Software Development*
+*   **Code Academy:** An interactive web-based educational game (Adventure/RPG Lite) designed for vocational students to learn programming concepts. Features a custom character creator, 8 structural logic levels, and an automated digital certificate generator.
+*   **Digital Ticketing System:** A web-based digital booking application built for a school theater production, featuring real-time camera barcode scanning and an interactive 100-seat selection grid.
+*   **Portfolio Website:** A clean, mobile-first professional portfolio website built with smooth scroll animations and a responsive card-grid layout.
 
 ---
 
-## 📬 Mari Terhubung
+## 🚀 What Am I Working On?
 
-Saya selalu terbuka untuk diskusi mengenai pengembangan web, teknologi, atau kolaborasi proyek.
-
-*   **Lokasi:** Pekalongan, Jawa Tengah, Indonesia
+Currently, I am expanding my horizons by:
+*   Building more complex web applications with heavily optimized database architectures.
+*   Deepening my UI/UX engineering skills using Tailwind CSS to craft seamless user experiences.
+*   Experimenting with hardware tuning to maximize network efficiency and system stability.
 
 ---
-*Terima kasih telah berkunjung ke profil saya!*
+
+## 📬 Let's Connect
+
+I am always open to discussing web development, AI engineering, or collaborating on exciting projects.
+
+*   **Location:** Pekalongan, Central Java, Indonesia
+
+---
+*Thank you for stopping by!*
