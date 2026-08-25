@@ -18,7 +18,7 @@ I am proficient in leveraging the following technologies and tools to build digi
 ## 🏆 Achievements & Featured Projects
 
 *   **2nd Place Winner - LKS (Lomba Kompetensi Siswa) 2026** - *Web Technologies*
-*   **Top 100 Finalist - Mayar Vibe Coding Competition 2026** - *Prompt Engineering & AI-Driven Software Development*
+*   **Top 100 Finalist - Juara Vibe Coding Competition 2026** - *Prompt Engineering & AI-Driven Software Development*
 *   **Code Academy:** An interactive web-based educational game (Adventure/RPG Lite) designed for vocational students to learn programming concepts. Features a custom character creator, 8 structural logic levels, and an automated digital certificate generator.
 *   **Digital Ticketing System:** A web-based digital booking application built for a school theater production, featuring real-time camera barcode scanning and an interactive 100-seat selection grid.
 *   **Portfolio Website:** A clean, mobile-first professional portfolio website built with smooth scroll animations and a responsive card-grid layout.
